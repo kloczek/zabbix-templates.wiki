@@ -1,1 +1,1 @@
-Templates development status
+[Templates development status](https://github.com/kloczek/zabbix-templates/wiki/Templates-development-status)
